@@ -1,0 +1,2 @@
+Welcome to the GMRIGHT it’s new software update and is created by wonderful developers , we are really looking to build something really great for our future partners and now we are working on deploy most of our work and 
+Git home base for gmright location in mobile advice 
